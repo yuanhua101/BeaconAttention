@@ -40,7 +40,7 @@ The speed report uses all 416 requests at each length from 16K to 128K.
 
 ```bash
 python evaluate_longbench_v2.py --model "$MODEL_PATH" --data_path /path/to/LongBench-v2/data.json \
-  --modes full_attention per_layer --taus 0.15 0.2 --max_new_tokens 8 \
+  --modes full_attention per_layer --taus 0.15 0.2 --max_new_tokens 128 \
   --fuse_kernel_fast --save_root runs/longbench_v2
 ```
 

@@ -94,7 +94,7 @@ def parse_args() -> argparse.Namespace:
             "max_new_tokens are reserved from this limit."
         ),
     )
-    parser.add_argument("--max_new_tokens", type=int, default=8)
+    parser.add_argument("--max_new_tokens", type=int, default=128)
     parser.add_argument("--max_samples", type=int, default=None)
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--base_gpu_id", type=int, default=0)
